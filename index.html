@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funny Flappy Face</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <div id="ui-layer">
+            <div id="score-display">0</div>
+            
+            <div id="start-screen" class="screen active">
+                <h1>Funny Flappy Face</h1>
+                <p>Click, Tap, or Spacebar to Flap!</p>
+                <div class="character-preview">
+                    <!-- Placeholder for the face -->
+                    <div class="face-circle"></div>
+                </div>
+                <p class="blink">Tap to Start</p>
+            </div>
+
+            <div id="game-over-screen" class="screen hidden">
+                <h1 id="game-over-title">WASTED</h1>
+                <p id="game-over-message">Skill Issue tbh</p>
+                <div class="score-board">
+                    <p>Score: <span id="final-score">0</span></p>
+                    <p>Best: <span id="best-score">0</span></p>
+                </div>
+                <button id="restart-btn">Try Again</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
